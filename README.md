@@ -61,6 +61,9 @@ Les corrections des TD d'assembleur sont disponibles dans le répertoire [soluti
 Le sujet de TP est disponible.
 * [TP](tp/tp.md) : Calculatrice à Notation Polonaise Inverse - Mis à jour le 03/12/2025
 
+### Sujets d'examens
+Les sujets des examens des années précédentes sont disponibles dans le répertoire [examens](examens)
+
 ## Années précédentes
 
 ### Cours 2025-2026
